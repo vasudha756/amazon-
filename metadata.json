@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Luxe E-Commerce",
+  "description": "A premium AI-powered shopping experience featuring a curated product catalog and an intelligent Gemini-driven personal shopper.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
